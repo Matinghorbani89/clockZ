@@ -1,0 +1,108 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-image: url(./images/363411.jpg);
+    background-size: cover;
+}
+.clock{
+    width: 350px;
+    height: 350px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    background-image:url(./images/clock.png);
+    background-size: cover;
+    border-radius: 50%;
+    box-shadow: inset 10px 10px 15px #202020,
+                inset -10px -10px 15px #202020;
+                /* justify-content: center; */
+}
+.clock::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #565c56;
+    border-radius: 50%;
+    z-index: 4;
+}
+/* .clock .hour{
+
+} */
+    /* huoer */
+.clock .hour{
+    position: absolute;
+    width: 135px;
+    height: 135px;
+    display: flex;
+    justify-content: center;
+}
+.hour::before{
+    content: '';
+    position: absolute;
+    width: 5px;
+    height: 70px;
+    background-color: rgb(177, 35, 35);
+    z-index: 3;
+    border-radius: 6px 6px 0 0;
+}
+    /* minuts */
+.clock .min{
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+ .min::before{
+    content: '';
+    position: absolute;
+    width: 4px;
+    height: 100px;
+    background: #e5e5e5;
+    z-index: 2;
+    border-radius: 6px 6px 0 0;
+} 
+
+    /* secends */
+
+.clock .sec {
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    display: flex;
+    justify-content: center;
+}
+.sec::before {
+    content: '';
+    position: absolute;
+    width: 2px;
+    height: 150px;
+    background: #17FB02;
+    z-index: 1;
+    border-radius: 6px 6px 0 0;
+
+}
+
+    /* s */
+
+h1{
+    font-size: 40px;
+    margin-top:50px ;
+        backdrop-filter: blur(1px);
+    background:rgba(255, 255, 255, 0.08) ;
+    border-radius: 30px;
+    padding:10px 20px;
+}
